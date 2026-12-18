@@ -85,16 +85,3 @@ The application can be deployed using **Vercel**.
 ## 🎯 Project Objective
 
 The objective of this project is to demonstrate how computer vision and hand gesture recognition can be used to create an interactive, touchless calculator experience.
-
-## 👩‍💻 Developer
-
-**Naga Keerthi Potharlanka**
-
-- GitHub: [Keerthi9092](https://github.com/Keerthi9092)
-- LinkedIn: [Naga Keerthi](https://www.linkedin.com/in/potharlanka-naga-keerthi/)
-
----
-
-⭐ If you find this project interesting, consider giving it a star!
-
-**Developed with ❤️ using JavaScript and MediaPipe.**
