@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b16">
+  <title>Gesture Calculator | Smart Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <div class="brand-mark">✦</div>
+      <div>
+        <p class="eyebrow">AI-POWERED INTERACTION</p>
+        <h1>Gesture Calculator</h1>
+      </div>
+      <span class="live-pill"><span></span> HAND TRACKING</span>
+    </header>
+
+    <section class="intro">
+      <h2>Calculate with a gesture.</h2>
+      <p>Start your camera, point at a key, and pinch your thumb and index finger to select it.</p>
+    </section>
+
+    <section class="workspace">
+      <div class="camera-card">
+        <div class="card-heading">
+          <div>
+            <p class="eyebrow">LIVE CAMERA</p>
+            <h3>Gesture control area</h3>
+          </div>
+          <span id="cameraStatus" class="status">Camera off</span>
+        </div>
+
+        <div id="cameraStage" class="camera-stage">
+          <video id="webcam" autoplay playsinline muted></video>
+          <canvas id="handCanvas"></canvas>
+          <div class="camera-shade"></div>
+
+          <div class="calculator-overlay">
+            <div class="display">
+              <span class="display-label">YOUR EXPRESSION</span>
+              <output id="display" aria-live="polite">0</output>
+            </div>
+            <div id="keypad" class="keypad" aria-label="Calculator keypad">
+              <button class="key utility" data-key="7">7</button>
+              <button class="key utility" data-key="8">8</button>
+              <button class="key utility" data-key="9">9</button>
+              <button class="key operator" data-key="+">+</button>
+
+              <button class="key utility" data-key="4">4</button>
+              <button class="key utility" data-key="5">5</button>
+              <button class="key utility" data-key="6">6</button>
+              <button class="key operator" data-key="-">−</button>
+
+              <button class="key utility" data-key="1">1</button>
+              <button class="key utility" data-key="2">2</button>
+              <button class="key utility" data-key="3">3</button>
+              <button class="key operator" data-key="*">×</button>
+
+              <button class="key clear" data-key="C">C</button>
+              <button class="key utility" data-key="0">0</button>
+              <button class="key equals" data-key="=">=</button>
+              <button class="key operator" data-key="/">÷</button>
+            </div>
+          </div>
+
+          <div id="cameraPlaceholder" class="camera-placeholder">
+            <div class="camera-icon">◎</div>
+            <strong>Your camera preview will appear here</strong>
+            <span>Allow camera access when your browser asks.</span>
+          </div>
+        </div>
+
+        <div class="camera-actions">
+          <button id="startButton" class="primary-button">Start camera</button>
+          <button id="stopButton" class="secondary-button" disabled>Stop camera</button>
+        </div>
+        <p id="message" class="message" role="status">Camera is off. Start it to begin hand tracking.</p>
+      </div>
+
+      <aside class="help-card">
+        <p class="eyebrow">HOW TO USE</p>
+        <h3>Three simple steps</h3>
+        <ol class="steps">
+          <li><span>1</span><div><strong>Start camera</strong><p>Allow webcam access in your browser.</p></div></li>
+          <li><span>2</span><div><strong>Point at a key</strong><p>Move your index fingertip over a calculator button in the preview.</p></div></li>
+          <li><span>3</span><div><strong>Pinch to select</strong><p>Bring your thumb and index finger together, then release.</p></div></li>
+        </ol>
+        <div class="gesture-tip">
+          <div class="pinch-symbol">🤏</div>
+          <div><strong>Gesture: pinch</strong><p>Keep your hand visible and well lit. Release your fingers between selections.</p></div>
+        </div>
+        <div class="feature-list">
+          <span>✓ Addition</span><span>✓ Subtraction</span>
+          <span>✓ Multiplication</span><span>✓ Division</span>
+        </div>
+        <p class="privacy-note">Camera frames are processed in your browser and are not uploaded by this app.</p>
+      </aside>
+    </section>
+
+    <footer>Built with JavaScript + MediaPipe Hand Landmarker</footer>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
